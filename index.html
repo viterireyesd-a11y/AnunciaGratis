@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnunciaGratis | El Tablón de Marcas</title>
+    <style>
+        :root { --p: #2563eb; --s: #10b981; --bg: #f8fafc; --text: #1e293b; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+        
+        /* Espacio para Google AdSense */
+        .ad-space { background: #e2e8f0; text-align: center; padding: 10px; font-size: 12px; color: #64748b; margin: 10px auto; max-width: 90%; border: 1px dashed #cbd5e1; }
+
+        header { background: white; padding: 1.5rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 1px 3px rgba(0,0,0,0.1); sticky: top; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--p); text-decoration: none; }
+        
+        .hero { text-align: center; padding: 60px 5%; background: white; }
+        .btn-main { background: var(--s); color: white; padding: 15px 35px; border-radius: 12px; text-decoration: none; font-weight: bold; display: inline-block; transition: 0.3s; box-shadow: 0 4px 14px rgba(16,185,129,0.4); }
+        .btn-main:hover { transform: scale(1.05); }
+
+        .container { padding: 40px 5%; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 25px; }
+        
+        .card { background: white; border-radius: 16px; overflow: hidden; border: 1px solid #e2e8f0; transition: 0.3s; position: relative; }
+        .card:hover { border-color: var(--p); box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+        .card-img { height: 180px; background: #f1f5f9; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .card-img img { width: 100%; height: 100%; object-fit: cover; }
+        .card-body { padding: 20px; }
+        .badge { background: #dbeafe; color: var(--p); padding: 4px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: bold; }
+        
+        .footer { text-align: center; padding: 40px; color: #94a3b8; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <div class="ad-space">ESPACIO PARA PUBLICIDAD (BANNER SUPERIOR)</div>
+
+    <header>
+        <a href="#" class="logo">ANUNCIA<span>GRATIS</span></a>
+        <a href="#unirse" style="color: var(--p); font-weight: 600; text-decoration: none;">¿Cómo funciona?</a>
+    </header>
+
+    <section class="hero">
+        <h1>¿Tienes una marca? Publícala aquí gratis.</h1>
+        <p>Conectamos emprendedores con clientes de forma directa y sin costos.</p>
+        <br>
+        <a href="https://forms.gle/TU_GOOGLE_FORM" target="_blank" class="btn-main">¡Publicar mi marca ahora!</a>
+    </section>
+
+    <div class="ad-space">ESPACIO PARA PUBLICIDAD (CONTENIDO)</div>
+
+    <main class="container">
+        <article class="card">
+            <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1556740734-7f95826913b8?auto=format&fit=crop&w=400" alt="Marca">
+            </div>
+            <div class="card-body">
+                <span class="badge">COMIDA</span>
+                <h3>Burgers del Valle</h3>
+                <p>Las mejores hamburguesas artesanales con ingredientes locales y frescos.</p>
+                <a href="#" style="color: var(--p); text-decoration: none; font-weight: bold;">Ver en WhatsApp →</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1491336477066-31156b5e4f35?auto=format&fit=crop&w=400" alt="Marca">
+            </div>
+            <div class="card-body">
+                <span class="badge">MODA</span>
+                <h3>Urban Style</h3>
+                <p>Ropa con diseño independiente para jóvenes con personalidad propia.</p>
+                <a href="#" style="color: var(--p); text-decoration: none; font-weight: bold;">Visitar Tienda →</a>
+            </div>
+        </article>
+    </main>
+
+    <div class="ad-space">ESPACIO PARA PUBLICIDAD (PIE DE PÁGINA)</div>
+
+    <footer class="footer">
+        © 2026 AnunciaGratis - Tu éxito es nuestro objetivo.
+    </footer>
+
+</body>
+</html>
